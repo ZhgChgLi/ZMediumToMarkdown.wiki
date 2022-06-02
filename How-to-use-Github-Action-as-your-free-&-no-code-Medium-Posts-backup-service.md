@@ -1,5 +1,6 @@
 # How to use Github Action as your free & no-code Medium Posts backup service
 - Free: [About billing for GitHub Actions](https://docs.github.com/en/actions/learn-github-actions/usage-limits-billing-and-administration)
+- Unlimited storage
 - No Code, no need to know how to coding
 - No Local Environment Requirement, no matter what is your computer environment, you can also use this on your smartphone :)
 
@@ -56,6 +57,7 @@ jobs:
 ![image](https://user-images.githubusercontent.com/33706588/171542075-dbf78987-2877-48ef-82b0-f5dd20319a94.png)
 ![image](https://user-images.githubusercontent.com/33706588/171542095-8de46fcc-9271-40bb-b30b-0a729ba4e475.png)
 - Click into `ZMediumToMarkdown` job to know current backup process
+- Waiting download process (I have 65 posts and take about 10 minutes to download)
 
 ![image](https://user-images.githubusercontent.com/33706588/171542255-43783826-2523-48b8-88a2-08ff89a2865f.png)
 - You'll see Succes Status if finished downloading
@@ -78,8 +80,6 @@ jobs:
 - Click **...** button on top-right
 - Click **Disable workflow**
 - auto-backup job will be suspended
-
-
 
 # Edit Medium's user or backup schedule
 ![image](https://user-images.githubusercontent.com/33706588/171543120-142244b1-9355-4116-a56f-85c9de3bdf0b.png)
