@@ -1,6 +1,7 @@
 # How to use Github Action as your free & no-code Medium Posts backup service
 - Free: [About billing for GitHub Actions](https://docs.github.com/en/actions/learn-github-actions/usage-limits-billing-and-administration)
 - Unlimited storage
+- Version control of backup posts
 - No Code, no need to know how to coding
 - No Local Environment Requirement, no matter what is your computer environment, you can also use this on your smartphone :)
 
