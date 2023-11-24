@@ -45,6 +45,12 @@ jobs:
 ![image](https://user-images.githubusercontent.com/33706588/171540288-5ac4d557-1131-407f-97d7-2223017188f1.png)
 - File Commit (Saved) Success!
 
+
+### [2023/11 Update] Step 2-1. Change Workflow Permissions
+Settings -> Actions -> General -> Workflow Permissions -> Read and write permissions -> ✅
+
+![1_1ZHF9CIOMV8S12Xw2P4B8g](https://github.com/ZhgChgLi/ZReviewTender-deploy-with-github-action/assets/33706588/b2b04098-aff3-4d37-98cb-f04971e7bf1d.png)
+
 ## Step 3. Running backup for the first time manually
 ![image](https://user-images.githubusercontent.com/33706588/171540609-1118b239-63f0-4933-8f07-5ee19f6587c5.png)
 - Click **Actions** on top menu
@@ -96,4 +102,24 @@ jobs:
 # Example Repo
 https://github.com/ZhgChgLi/ZMediumToMarkdown-github-action
 
+### If you are facing Run ZMediumToMarkdown Automatic Bot Failed ❌
+```
+remote: Write access to repository not granted.
+fatal: unable to access 'https://github.com/zhgtest/test-init/': The requested URL returned error: 403
+Error: Invalid status code: 128
+    at ChildProcess.<anonymous> (/home/runner/work/_actions/stefanzweifel/git-auto-commit-action/v4/index.js:17:19)
+    at ChildProcess.emit (node:events:513:28)
+    at maybeClose (node:internal/child_process:1100:16)
+    at Process.ChildProcess._handle.onexit (node:internal/child_process:304:5) {
+  code: 128
+}
+
+Error: Invalid status code: 128
+    at ChildProcess.<anonymous> (/home/runner/work/_actions/stefanzweifel/git-auto-commit-action/v4/index.js:17:19)
+    at ChildProcess.emit (node:events:513:28)
+    at maybeClose (node:internal/child_process:1100:16)
+    at Process.ChildProcess._handle.onexit (node:internal/child_process:304:5)
+```
+
+Please follow step 2-1 and retry running github action.
 
