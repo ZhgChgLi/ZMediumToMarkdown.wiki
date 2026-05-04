@@ -1,5 +1,3 @@
-# Setting Up Medium Cookies and a Cloudflare Worker Proxy
-
 Medium's GraphQL endpoint sits behind Cloudflare's bot management layer. Out of the box, two things tend to break unauthenticated runs:
 
 1. **Cloudflare blocks the request** with an HTTP 403 "Just a moment…" challenge — particularly common from cloud runners (GitHub Actions, datacenter IPs, headless browsers).
