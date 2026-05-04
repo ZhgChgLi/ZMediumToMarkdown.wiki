@@ -23,6 +23,9 @@ The `sid` cookie carries your session token; `uid` identifies your account. Both
 
 ### Steps
 
+<img alt="image" src="https://github.com/user-attachments/assets/6a7c72e7-73be-4ff3-9429-06561b7ba92b" />
+
+
 1. Open <https://medium.com> in a browser and **make sure you are logged in** to your Medium account. If you have a Member subscription, log in with the Member account so paywalled posts you can normally read are also unlocked here.
 2. Open DevTools:
     - **Chrome / Edge**: `View → Developer → Developer Tools` (or `F12`), then go to the **Application** tab.
